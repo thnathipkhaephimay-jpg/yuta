@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>จุดชมวิวเขาใหญ่</title>
+
+    <!-- เชื่อมต่อไฟล์ CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ส่วนหัว -->
+    <header>
+        <h1>🌿 จุดชมวิวเขาใหญ่ 🌿</h1>
+        <p>สัมผัสธรรมชาติ ชมวิวภูเขา และสูดอากาศบริสุทธิ์</p>
+    </header>
+
+    <!-- เมนู -->
+    <nav>
+        <a href="#home">หน้าแรก</a>
+        <a href="#view">จุดชมวิว</a>
+        <a href="#activity">กิจกรรม</a>
+        <a href="#contact">ติดต่อ</a>
+    </nav>
+
+    <!-- เนื้อหาหลัก -->
+    <main class="container" id="home">
+
+        <!-- กรอบหลัก -->
+        <div class="view-card" id="view">
+
+            <!-- รูปภาพ -->
+            <div class="image-box">
+                <img
+                    src="https://images.unsplash.com/photo-1500534623283-312aade485b7"
+                    alt="วิวธรรมชาติและภูเขา"
+                >
+            </div>
+
+            <!-- เนื้อหา -->
+            <div class="content">
+
+                <h2>🏔️ จุดชมวิวเขาใหญ่</h2>
+
+                <p>
+                    เขาใหญ่เป็นสถานที่ท่องเที่ยวทางธรรมชาติที่มีความสวยงาม
+                    รายล้อมไปด้วยภูเขาและผืนป่า เหมาะสำหรับการพักผ่อน
+                    ชมวิว ถ่ายรูป และสัมผัสบรรยากาศอันเงียบสงบ
+                </p>
+
+                <!-- ข้อมูลสถานที่ -->
+                <div class="information">
+
+                    <div class="info-box">
+                        <span>📍</span>
+                        <h3>สถานที่</h3>
+                        <p>เขาใหญ่</p>
+                    </div>
+
+                    <div class="info-box">
+                        <span>🌳</span>
+                        <h3>บรรยากาศ</h3>
+                        <p>ธรรมชาติและภูเขา</p>
+                    </div>
+
+                    <div class="info-box" id="activity">
+                        <span>📸</span>
+                        <h3>กิจกรรม</h3>
+                        <p>ชมวิวและถ่ายรูป</p>
+                    </div>
+
+                </div>
+
+                <!-- ปุ่ม -->
+                <button type="button" onclick="showMessage()">
+                    🌄 ชมความสวยงาม
+                </button>
+
+            </div>
+        </div>
+
+    </main>
+
+    <!-- ส่วนท้าย -->
+    <footer id="contact">
+        <p>© 2026 เว็บไซต์แนะนำจุดชมวิวเขาใหญ่</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        function showMessage() {
+            alert("🌿 ขอให้สนุกกับการชมความสวยงามของเขาใหญ่ครับ 🌄");
+        }
+    </script>
+
+</body>
+</html>
